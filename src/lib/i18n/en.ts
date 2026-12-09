@@ -134,7 +134,7 @@ export const en = {
 		another: 'Write another'
 	},
 	call: {
-		kobe: 'In Kobe it is ',
+		clock: 'For Eric it is ',
 		yours: 'slots show in your time zone',
 		reading: 'Reading the calendar',
 		slow: 'The calendar is slow to arrive',

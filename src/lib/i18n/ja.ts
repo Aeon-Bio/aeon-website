@@ -131,7 +131,7 @@ export const ja: Messages = {
 		another: 'もう一通書く'
 	},
 	call: {
-		kobe: '神戸の現在時刻 ',
+		clock: 'エリックの現在時刻 ',
 		yours: '枠はあなたのタイムゾーンで表示されます',
 		reading: 'カレンダーを読み込んでいます',
 		slow: 'カレンダーの読み込みに時間がかかっています',

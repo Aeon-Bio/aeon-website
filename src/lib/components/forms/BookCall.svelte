@@ -1,9 +1,9 @@
 <!--
   BookCall — Eric's Google appointment schedule, framed as an instrument viewport.
 
-  The person arrives to pick a time with someone eleven to seventeen hours away.
+  The person arrives to pick a time with someone who may be many hours away.
   Two things carry weight: what time it is for Eric, and whether the calendar is
-  coming. So the slip says Kobe's clock (live, to the minute), and while Google's
+  coming. So the slip says Eric's clock (live, to the minute; ERIC_ZONE below), and while Google's
   page loads the viewport draws the shape that is about to arrive (day columns of
   slots) under a slow stage scan, instead of a spinner. The real page fades in over
   its own silhouette. A plain link out is always present: third-party cookies or a
@@ -32,17 +32,20 @@
 	type Frame = 'loading' | 'slow' | 'lit' | 'ready';
 	let frame: Frame = 'loading';
 
-	let kobe = '';
+	/** where Eric is; change this one line when he moves */
+	const ERIC_ZONE = 'Asia/Tokyo';
+
+	let eric = '';
 	let sameZone = false;
 
-	const kobeClock = new Intl.DateTimeFormat(undefined, {
-		timeZone: 'Asia/Tokyo',
+	const ericClock = new Intl.DateTimeFormat(undefined, {
+		timeZone: ERIC_ZONE,
 		hour: 'numeric',
 		minute: '2-digit'
 	});
 
 	function tick() {
-		kobe = kobeClock.format(new Date());
+		eric = ericClock.format(new Date());
 	}
 
 	let paint: ReturnType<typeof setTimeout>;
@@ -54,7 +57,7 @@
 	onMount(() => {
 		tick();
 		sameZone =
-			new Intl.DateTimeFormat('en', { timeZone: 'Asia/Tokyo', timeZoneName: 'shortOffset' }).format(
+			new Intl.DateTimeFormat('en', { timeZone: ERIC_ZONE, timeZoneName: 'shortOffset' }).format(
 				0
 			) === new Intl.DateTimeFormat('en', { timeZoneName: 'shortOffset' }).format(0);
 		// align the clock to the minute boundary, then step once a minute
@@ -84,9 +87,9 @@
 
 <div class="book">
 	<p class="slip">
-		{#if kobe}
+		{#if eric}
 			<span class="here" aria-hidden="true"></span>
-			<span>{c.kobe}<time class="clock">{kobe}</time></span>
+			<span>{c.clock}<time class="clock">{eric}</time></span>
 			{#if !sameZone}<span class="sep" aria-hidden="true">·</span><span class="yours"
 					>{c.yours}</span
 				>{/if}
@@ -162,7 +165,7 @@
 		color: var(--ink-30);
 	}
 
-	/* a live point: Kobe is a place where it is a time right now */
+	/* a live point: where Eric is, it is a time right now */
 	.here {
 		position: relative;
 		width: 6px;
