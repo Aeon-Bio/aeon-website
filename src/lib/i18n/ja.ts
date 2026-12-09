@@ -7,14 +7,14 @@ export const ja: Messages = {
 	meta: {
 		title: 'aeon.science',
 		description:
-			'分注ロボットの上に載り、標準プレートの中で細胞を生かしたまま、ロボットが条件を変えるあいだ撮影し続ける装置。どの条件で細胞がよく機能するのかが見えてきます。',
+			'分注ロボットに組み込まれ、標準プレートの中で細胞を生かしたまま、ロボットが条件を変えるあいだ観察し続ける装置。どの条件で細胞がよく機能するのかが見えてきます。',
 		ogTitle: 'aeon.science',
 		ogDescription:
-			'分注ロボットの上に載り、標準プレートの中で細胞を生かしたまま、ロボットが条件を変えるあいだ撮影し続ける装置。',
+			'分注ロボットに組み込まれ、標準プレートの中で細胞を生かしたまま、ロボットが条件を変えるあいだ観察し続ける装置。',
 		ogLocale: 'ja_JP'
 	},
 	hero: {
-		line: '生細胞実験のためのオープンハードウェア',
+		line: '生細胞実験のための装置',
 		h1: '変えて、観る。',
 		cue: 'しくみを見る'
 	},
@@ -22,7 +22,7 @@ export const ja: Messages = {
 		h2a: 'ひとりの人の、細胞がひとつ。',
 		h2b: 'たずねて、またたずねる。',
 		lede: '何かが届く。細胞は、光で答える。測るために壊すことは、ない。',
-		horizon: 'この先にあるのは、治療の前に、その人自身の細胞にたずねる病院。'
+		horizon: 'この先にあるのは、治療の前に、その人自身の細胞にたずねること。'
 	},
 	record: {
 		still: '三度、たずねた。同じ細胞。'
@@ -38,7 +38,7 @@ export const ja: Messages = {
 	founders: {
 		h2: '創業者',
 		stage:
-			'装置はまだ設計の段階で、細胞を入れたことはありません。エリックは2026年11月まで神戸にいて、細胞アッセイを担う人たちに、何を測り、どこに時間がかかるのかを聞いて回っています。'
+			'装置はまだ設計の段階で、細胞を入れたことはありません。私たちはいま、細胞アッセイを担う人たちに、何を測り、どこに時間がかかるのかを聞いて回っています。'
 	},
 	eric: {
 		name: 'エリック・モックラー',
@@ -80,7 +80,7 @@ export const ja: Messages = {
 		call: '通話を予約する'
 	},
 	colophon: {
-		text: 'CERN-OHL-S-2.0 のオープンハードウェア · ',
+		text: 'コードと設計ファイル · ',
 		link: 'GitHub: Aeon-Bio'
 	},
 	switch: {
@@ -194,7 +194,7 @@ export const nativeCheck: readonly { key: string; note: string; open?: boolean }
 	},
 	{
 		key: 'dish.horizon',
-		note: '治療の前に、その人自身の細胞にたずねる病院。: the horizon; confirm it does not read as a clinic selling unproven therapy (再生医療等安全性確保法 context).',
+		note: '治療の前に、その人自身の細胞にたずねること。: the horizon, no longer names a hospital (9 Dec 2026); confirm it does not read as a clinic selling unproven therapy (再生医療等安全性確保法 context).',
 		open: true
 	},
 	{

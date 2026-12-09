@@ -7,14 +7,14 @@ export const en = {
 	meta: {
 		title: 'aeon.science',
 		description:
-			'An instrument that sits on a liquid-handling robot, keeps cells alive in standard plates, and images them while the robot changes their conditions, so you can see which conditions make the cells work well.',
+			'An instrument that is integrated into a pipetting robot, keeps cells alive in standard plates, and observes them while the robot changes their conditions, so you can see which conditions make the cells work well.',
 		ogTitle: 'aeon.science',
 		ogDescription:
-			'An instrument that sits on a liquid-handling robot, keeps cells alive in standard plates, and images them while the robot changes their conditions.',
+			'An instrument that is integrated into a pipetting robot, keeps cells alive in standard plates, and observes them while the robot changes their conditions.',
 		ogLocale: 'en_US'
 	},
 	hero: {
-		line: 'Open hardware for live-cell experiments.',
+		line: 'An instrument for live-cell experiments.',
 		h1: 'Change something. Watch.',
 		cue: 'See how it works'
 	},
@@ -24,7 +24,7 @@ export const en = {
 		// the sentence that names what is on the screen, beside it
 		lede: 'Something arrives. The cell answers in light. Nothing is destroyed to be read.',
 		// where this points, within one scroll of the figure
-		horizon: 'Where this points: a hospital that asks a person’s own cells before it treats them.'
+		horizon: 'Where this points: a person’s own cells, asked before the person is treated.'
 	},
 	record: {
 		// reduced motion only: the figure is one still, so one sentence says what it would have shown
@@ -41,7 +41,7 @@ export const en = {
 	founders: {
 		h2: 'Founders',
 		stage:
-			'The instrument is in design and has not yet held cells. Eric is in Kobe until November 2026, asking the people who run cell assays what they measure and what is slow about it.'
+			'The instrument is in design and has not yet held cells. We are asking the people who run cell assays what they measure and what is slow about it.'
 	},
 	eric: {
 		name: 'Eric Jing Mockler',
@@ -81,7 +81,7 @@ export const en = {
 		call: 'Book a call'
 	},
 	colophon: {
-		text: 'Open hardware under CERN-OHL-S-2.0 · ',
+		text: 'Code and design files · ',
 		link: 'Aeon-Bio on GitHub'
 	},
 	switch: {

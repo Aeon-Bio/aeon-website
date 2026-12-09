@@ -89,7 +89,7 @@ test('homepage has a title and meta description', () => {
 	);
 	assert.match(
 		en.meta.description,
-		/^An instrument that sits on a liquid-handling robot[^"]*make the cells work well\.$/,
+		/^An instrument that is integrated into a pipetting robot[^"]*make the cells work well\.$/,
 		'en.meta.description'
 	);
 	assert.match(

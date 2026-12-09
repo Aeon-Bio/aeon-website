@@ -65,10 +65,10 @@ test('hero carries exactly the brief: wordmark, one line, four-word h1, one cue'
 		/<h1 id="hero-heading">(?:Change something\. Watch\.|[^<]*\{[^}]*hero\.h1[\s\S]*?)<\/h1>/,
 		'h1'
 	);
-	renders(hero, 'hero.line', 'Open hardware for live-cell experiments.', 'italic line');
+	renders(hero, 'hero.line', 'An instrument for live-cell experiments.', 'italic line');
 	assert.match(
 		hero,
-		/class="line">(?:Open hardware for live-cell experiments\.|\{[^}]*hero\.line\})</,
+		/class="line">(?:An instrument for live-cell experiments\.|\{[^}]*hero\.line\})</,
 		'italic line'
 	);
 	assert.match(hero, /class="wordmark">aeon<span>\.science<\/span>/, 'wordmark');

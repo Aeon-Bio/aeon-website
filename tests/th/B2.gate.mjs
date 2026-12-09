@@ -49,7 +49,7 @@ test('the words name it once: one person, one cell, asked and kept; no count lin
 	assert.equal(en.dish.h2a, 'One person’s cell.');
 	assert.equal(en.dish.h2b, 'Asked, and asked again.');
 	assert.match(en.dish.lede, /Nothing is destroyed to be read/, 'the lede says what the difference is, once');
-	assert.match(en.dish.horizon, /hospital/, 'the horizon sits beside the figure');
+	assert.match(en.dish.horizon, /own cells/, 'the horizon sits beside the figure');
 	assert.deepEqual(Object.keys(en.record), ['still'], 'no count line: the figure shows the asking; one sentence only under reduced motion');
 	assert.ok(!('beats' in en) && !('result' in en.readout), 'no beats, no row result');
 	assert.match(en.a11y.figure, /Tap or click the cell/, 'the figure description says how to act');

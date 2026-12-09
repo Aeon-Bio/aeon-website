@@ -21,7 +21,7 @@ test('staging serves the refocused page', { timeout: 60_000 }, async () => {
 	const res = await fetch(STAGING, { headers: { 'cache-control': 'no-cache' } });
 	assert.equal(res.status, 200, `staging status ${res.status}`);
 	const html = await res.text();
-	assert.match(html, /Open hardware for live-cell experiments/, 'hero line live');
+	assert.match(html, /An instrument for live-cell experiments/, 'hero line live');
 	for (const re of DENY) {
 		assert.doesNotMatch(html, re, `legacy string live: ${re}`);
 	}
