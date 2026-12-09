@@ -22,7 +22,7 @@ export const ja: Messages = {
 		h2a: 'ひとりの人の、細胞がひとつ。',
 		h2b: 'たずねて、またたずねる。',
 		lede: '何かが届く。細胞は、光で答える。測るために壊すことは、ない。',
-		horizon: 'この先にあるのは、治療の前に、その人自身の細胞にたずねること。'
+		horizon: 'この先にあるのは、治療の前に、その人自身の細胞にたずねる病院。'
 	},
 	record: {
 		still: '三度、たずねた。同じ細胞。'
@@ -194,7 +194,7 @@ export const nativeCheck: readonly { key: string; note: string; open?: boolean }
 	},
 	{
 		key: 'dish.horizon',
-		note: '治療の前に、その人自身の細胞にたずねること。: the horizon, no longer names a hospital (9 Dec 2026); confirm it does not read as a clinic selling unproven therapy (再生医療等安全性確保法 context).',
+		note: '治療の前に、その人自身の細胞にたずねる病院。: the horizon; confirm it does not read as a clinic selling unproven therapy (再生医療等安全性確保法 context).',
 		open: true
 	},
 	{

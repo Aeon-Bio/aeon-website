@@ -24,7 +24,7 @@ export const en = {
 		// the sentence that names what is on the screen, beside it
 		lede: 'Something arrives. The cell answers in light. Nothing is destroyed to be read.',
 		// where this points, within one scroll of the figure
-		horizon: 'Where this points: a person’s own cells, asked before the person is treated.'
+		horizon: 'Where this points: a hospital that asks a person’s own cells before it treats them.'
 	},
 	record: {
 		// reduced motion only: the figure is one still, so one sentence says what it would have shown
