@@ -64,7 +64,9 @@ export const handle: Handle = async ({ event, resolve }) => {
 	try {
 		if (url.pathname === '/') response.headers.append('vary', 'Accept-Language, Cookie');
 		// previews (*.pages.dev) stay out of search; only aeon.science is indexed
-		if (url.hostname.endsWith('.pages.dev')) response.headers.set('x-robots-tag', 'noindex, nofollow');
+		// pages under /for/ are written for one reader and are never indexed
+		if (url.hostname.endsWith('.pages.dev') || url.pathname.startsWith('/for/'))
+			response.headers.set('x-robots-tag', 'noindex, nofollow');
 	} catch {
 		// immutable headers: nothing to add
 	}
